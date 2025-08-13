@@ -155,20 +155,47 @@
             background: rgba(202, 180, 133, 0.1);
             border: 3px solid #cab485;
             border-radius: 20px;
-            padding: 30px;
-            text-align: center;
+            padding: 40px;
+            text-align: left;
             transition: all 0.4s ease;
             backdrop-filter: blur(10px);
             margin: 20px;
-            min-height: 200px;
+            min-height: 300px;
             display: flex;
             flex-direction: column;
             justify-content: center;
             animation: zoomIn 1s ease;
+            max-width: 1000px;
+        }
+
+        .disc-card h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 3rem;
+        }
+
+        .disc-card .profile-emoji {
+            font-size: 4rem;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .disc-card .profile-section {
+            margin-bottom: 15px;
+        }
+
+        .disc-card .profile-section strong {
+            color: #cab485;
+            font-size: 1.4rem;
+        }
+
+        .disc-card .profile-section span {
+            font-size: 1.3rem;
+            line-height: 1.6;
         }
 
         .disc-card:hover {
-            transform: scale(1.1) rotate(2deg);
+            transform: scale(1.05);
             background: rgba(202, 180, 133, 0.25);
             box-shadow: 0 15px 40px rgba(202, 180, 133, 0.4);
         }
@@ -333,6 +360,11 @@
                 font-size: 1.5rem;
                 padding: 20px;
             }
+
+            .disc-card {
+                padding: 25px;
+                margin: 10px;
+            }
         }
     </style>
 </head>
@@ -390,199 +422,114 @@
             </div>
         </div>
 
-        <!-- Slide 6 - Arquitetura 1 -->
-        <div class="slide">
-            <h1>Arquitetura Operacional</h1>
-            <div class="single-point">
-                <strong>Pré-evento:</strong> Mapeamento e priorização
-            </div>
-        </div>
+        <!-- INÍCIO DA SEÇÃO DISC DETALHADA -->
 
-        <!-- Slide 7 - Arquitetura 2 -->
+        <!-- Slide 6 - Introdução DISC -->
         <div class="slide">
-            <h1>Arquitetura Operacional</h1>
-            <div class="single-point">
-                <strong>Dia 1:</strong> Reciprocidade + leitura de perfil + coleta de dores/objetivos + conversão (D/I) + acordos (S/C)
-            </div>
-        </div>
-
-        <!-- Slide 8 - Arquitetura 3 -->
-        <div class="slide">
-            <h1>Arquitetura Operacional</h1>
-            <div class="single-point">
-                <strong>Dia 2:</strong> Coleta de objeções → <strong>nova abordagem do especialista</strong> → última rodada de fechamento
-            </div>
-        </div>
-
-        <!-- Slide 9 - Dados -->
-        <div class="slide">
-            <h1>Princípio Fundamental</h1>
+            <h1>Perfis Comportamentais DISC</h1>
             <div class="highlight-box">
-                <p class="urgency">Tudo registrado. Sem dados = sem direção.</p>
+                <p class="decision-focus">Antes de vender, você precisa entender quem está na sua frente.</p>
+                <p>Cada perfil tem uma forma específica de tomar decisão.</p>
+                <p class="urgency">Erre o perfil = erre a venda</p>
             </div>
         </div>
 
-        <!-- Slide 10 - Passo 1 -->
+        <!-- Slide 7 - Perfil Dominante Detalhado -->
         <div class="slide">
-            <h1>Papéis Fundamentais no Comercial</h1>
-            <div class="single-point">
-                <strong>1º Passo:</strong> Recepção + clima + triagem inicial
-            </div>
-        </div>
-
-        <!-- Slide 11 - Passo 2 -->
-        <div class="slide">
-            <h1>Papéis Fundamentais no Comercial</h1>
-            <div class="single-point">
-                <strong>2º Passo:</strong> Identificar perfil + registrar dados
-            </div>
-        </div>
-
-        <!-- Slide 12 - Passo 3 -->
-        <div class="slide">
-            <h1>Papéis Fundamentais no Comercial</h1>
-            <div class="single-point">
-                <strong>3º Passo:</strong> Conduzir conversas 1:1 + criar APP*
-            </div>
-        </div>
-
-        <!-- Slide 13 - Passo 3 + APP Explicação -->
-        <div class="slide">
-            <h1>Papéis Fundamentais no Comercial</h1>
-            <div class="single-point" style="margin-bottom: 40px; animation: slideInUp 1s ease;">
-                <strong>3º Passo:</strong> Conduzir conversas 1:1 + criar APP*
-            </div>
-            <div class="highlight-box" style="animation: fadeInUp 1.5s ease 0.5s both;">
-                <p class="decision-focus">*APP = Acordo de Próximo Passo</p>
-                <div class="app-explanation">
-                    <p>Em time pequeno, alguém acumula funções — mas a <strong>função</strong> não pode desaparecer.</p>
+            <h1>🟥 Perfil Dominante</h1>
+            <div class="disc-card disc-d">
+                <div class="profile-emoji">🎯</div>
+                <h2>DIRETO E PRÁTICO</h2>
+                <div class="profile-section">
+                    <strong>Características:</strong> <span>Pessoa prática, impaciente e direta</span>
+                </div>
+                <div class="profile-section">
+                    <strong>Busca:</strong> <span>resultado, ganho de tempo, autoridade e impacto direto</span>
+                </div>
+                <div class="profile-section">
+                    <strong>Evita:</strong> <span>conversa fiada, detalhes excessivos e falta de foco</span>
+                </div>
+                <div class="profile-section">
+                    <strong>Foco Mental:</strong> <span>Isso me dá resultado? Quanto eu ganho? Em quanto tempo?</span>
                 </div>
             </div>
         </div>
 
-        <!-- Slide 14 - Passo 4 -->
+        <!-- Slide 8 - Perfil Influente Detalhado -->
         <div class="slide">
-            <h1>Papéis Fundamentais no Comercial</h1>
-            <div class="single-point">
-                <strong>4º Passo:</strong> Fazer proposta da mentoria + negociar + direcionar para fechamento
-            </div>
-        </div>
-
-        <!-- Slide 15 - Passo 5 -->
-        <div class="slide">
-            <h1>Papéis Fundamentais no Comercial</h1>
-            <div class="single-point">
-                <strong>5º Passo:</strong> Estar sempre atento para direcionar ao fechamento (auditório, caixa)
-            </div>
-        </div>
-
-        <!-- Slide 16 - Passo 6 -->
-        <div class="slide">
-            <h1>Papéis Fundamentais no Comercial</h1>
-            <div class="single-point">
-                <strong>6º Passo:</strong> Verificar com financeiro: contrato assinado + pagamento + conferência de dados
-            </div>
-        </div>
-
-        <!-- Slide 17 - Regra de Ouro -->
-        <div class="slide">
-            <h1>Regra de Ouro</h1>
-            <div class="highlight-box">
-                <h2 class="decision-focus">1) RELACIONE → 2) MAPEIE → 3) ADAPTE → 4) ACORDE → 5) FECHE</h2>
-            </div>
-        </div>
-
-        <!-- Slide 18 - Regra de Ouro Alerta -->
-        <div class="slide">
-            <h1>Regra de Ouro</h1>
-            <div class="highlight-box">
-                <p class="urgency">Pular 1) ou 2) te condena a descontos.</p>
-                <p class="urgency">Sem Acordo de Próximo Passo, a chance evapora.</p>
-            </div>
-        </div>
-
-        <!-- Slide 19 - DISC Título -->
-        <div class="slide">
-            <h1>Perfis DISC</h1>
-            <div class="highlight-box">
-                <p class="decision-focus">Você adapta ritmo, linguagem e como trazer provas de resultado ao perfil.</p>
-                <p class="decision-focus">Simples assim.</p>
-            </div>
-        </div>
-
-        <!-- Slide 20 - DISC D -->
-        <div class="slide">
-            <h1>Perfil D - Dominante</h1>
-            <div class="disc-card disc-d">
-                <h2>DIRETO</h2>
-                <p>ROI, ganho de tempo é muito importante</p>
-                <p>Quer resultados AGORA</p>
-            </div>
-        </div>
-
-        <!-- Slide 21 - DISC I -->
-        <div class="slide">
-            <h1>Perfil I - Influente</h1>
+            <h1>🟨 Perfil Influente</h1>
             <div class="disc-card disc-i">
-                <h2>EMOCIONAL</h2>
-                <p>Emoção, pertencimento, energia</p>
-                <p>Quer se sentir especial</p>
+                <div class="profile-emoji">✨</div>
+                <h2>EMOCIONAL E CARISMÁTICO</h2>
+                <div class="profile-section">
+                    <strong>Características:</strong> <span>Pessoa carismática, criativa, expressiva e guiada por emoções, reconhecimento e conexão humana</span>
+                </div>
+                <div class="profile-section">
+                    <strong>Busca:</strong> <span>pertencimento, ser ouvido, leveza no processo, reconhecimento</span>
+                </div>
+                <div class="profile-section">
+                    <strong>Evita:</strong> <span>conversas técnicas, frieza, falta de empatia, ambientes sem energia</span>
+                </div>
+                <div class="profile-section">
+                    <strong>Foco Mental:</strong> <span>Conexão emocional e reconhecimento</span>
+                </div>
             </div>
         </div>
 
-        <!-- Slide 22 - DISC S -->
+        <!-- Slide 9 - Perfil Estável Detalhado -->
         <div class="slide">
-            <h1>Perfil S - Estável</h1>
+            <h1>🟩 Perfil Estável</h1>
             <div class="disc-card disc-s">
-                <h2>SEGURANÇA</h2>
-                <p>Segurança, passo a passo, suporte</p>
-                <p>Quer garantias e tranquilidade</p>
+                <div class="profile-emoji">🛡️</div>
+                <h2>SEGURO E COLABORATIVO</h2>
+                <div class="profile-section">
+                    <strong>Características:</strong> <span>Pessoa leal, gentil, colaborativa, com foco em segurança, previsibilidade e ambiente harmonioso</span>
+                </div>
+                <div class="profile-section">
+                    <strong>Busca:</strong> <span>apoio, passo a passo claro, estrutura confiável, relacionamento de confiança</span>
+                </div>
+                <div class="profile-section">
+                    <strong>Evita:</strong> <span>pressão, mudanças bruscas, decisões rápidas, ambiente agressivo</span>
+                </div>
+                <div class="profile-section">
+                    <strong>Foco Mental:</strong> <span>Segurança e estabilidade no processo</span>
+                </div>
             </div>
         </div>
 
-        <!-- Slide 23 - DISC C -->
+        <!-- Slide 10 - Perfil Conforme Detalhado -->
         <div class="slide">
-            <h1>Perfil C - Conforme</h1>
+            <h1>🟦 Perfil Conforme</h1>
             <div class="disc-card disc-c">
-                <h2>LÓGICA</h2>
-                <p>Lógica, dados, prova, método</p>
-                <p>Quer números e evidências</p>
+                <div class="profile-emoji">📊</div>
+                <h2>ANALÍTICO E LÓGICO</h2>
+                <div class="profile-section">
+                    <strong>Características:</strong> <span>Pessoa analítica, lógica, objetiva, exigente e crítica</span>
+                </div>
+                <div class="profile-section">
+                    <strong>Busca:</strong> <span>dados concretos, processo validado, prova técnica, autonomia com segurança</span>
+                </div>
+                <div class="profile-section">
+                    <strong>Evita:</strong> <span>exageros, emoções exageradas, pressão, informação vaga</span>
+                </div>
+                <div class="profile-section">
+                    <strong>Foco Mental:</strong> <span>Análise e validação baseada em dados</span>
+                </div>
             </div>
         </div>
 
-        <!-- Slide 24 - Leitura D -->
+        <!-- Slide 11 - Leitura Rápida dos Perfis -->
         <div class="slide">
-            <h1>Leitura Rápida: Dominante</h1>
-            <div class="single-point">
-                <strong>D:</strong> frases curtas, sempre ser objetivo, perguntas de resultado
+            <h1>Leitura Rápida dos Perfis</h1>
+            <div class="highlight-box">
+                <p><strong>🟥 D:</strong> frases curtas, sempre ser objetivo, perguntas de resultado</p>
+                <p><strong>🟨 I:</strong> fala bastante, histórias, contato visual caloroso</p>
+                <p><strong>🟩 S:</strong> ouve mais, tom calmo, busca segurança e processo</p>
+                <p><strong>🟦 C:</strong> perguntas técnicas, quer métricas e detalhes</p>
             </div>
         </div>
 
-        <!-- Slide 25 - Leitura I -->
-        <div class="slide">
-            <h1>Leitura Rápida: Influente</h1>
-            <div class="single-point">
-                <strong>I:</strong> fala bastante, histórias, contato visual caloroso
-            </div>
-        </div>
-
-        <!-- Slide 26 - Leitura S -->
-        <div class="slide">
-            <h1>Leitura Rápida: Estável</h1>
-            <div class="single-point">
-                <strong>S:</strong> ouve mais, tom calmo, busca segurança e processo
-            </div>
-        </div>
-
-        <!-- Slide 27 - Leitura C -->
-        <div class="slide">
-            <h1>Leitura Rápida: Conforme</h1>
-            <div class="single-point">
-                <strong>C:</strong> perguntas técnicas, quer métricas e detalhes
-            </div>
-        </div>
-
-        <!-- Slide 28 - Ajuste -->
+        <!-- Slide 12 - Ajuste de Perfil -->
         <div class="slide">
             <h1>Dica de Ouro</h1>
             <div class="highlight-box">
@@ -591,55 +538,168 @@
             </div>
         </div>
 
-        <!-- Slide 29 - Perguntas D 1 -->
+        <!-- FIM DA SEÇÃO DISC DETALHADA -->
+
+        <!-- Slide 13 - Arquitetura 1 -->
         <div class="slide">
-            <h1>Perguntas-Chave: Dominante</h1>
+            <h1>Arquitetura Operacional</h1>
+            <div class="single-point">
+                <strong>Pré-evento:</strong> Mapeamento e priorização
+            </div>
+        </div>
+
+        <!-- Slide 14 - Arquitetura 2 -->
+        <div class="slide">
+            <h1>Arquitetura Operacional</h1>
+            <div class="single-point">
+                <strong>Dia 1:</strong> Reciprocidade + leitura de perfil + coleta de dores/objetivos + conversão (D/I) + acordos (S/C)
+            </div>
+        </div>
+
+        <!-- Slide 15 - Arquitetura 3 -->
+        <div class="slide">
+            <h1>Arquitetura Operacional</h1>
+            <div class="single-point">
+                <strong>Dia 2:</strong> Coleta de objeções → <strong>nova abordagem do especialista</strong> → última rodada de fechamento
+            </div>
+        </div>
+
+        <!-- Slide 16 - Dados -->
+        <div class="slide">
+            <h1>Princípio Fundamental</h1>
+            <div class="highlight-box">
+                <p class="urgency">Tudo registrado. Sem dados = sem direção.</p>
+            </div>
+        </div>
+
+        <!-- Slide 17 - Passo 1 -->
+        <div class="slide">
+            <h1>Papéis Fundamentais no Comercial</h1>
+            <div class="single-point">
+                <strong>1º Passo:</strong> Recepção + clima + triagem inicial
+            </div>
+        </div>
+
+        <!-- Slide 18 - Passo 2 -->
+        <div class="slide">
+            <h1>Papéis Fundamentais no Comercial</h1>
+            <div class="single-point">
+                <strong>2º Passo:</strong> Identificar perfil + registrar dados
+            </div>
+        </div>
+
+        <!-- Slide 19 - Passo 3 -->
+        <div class="slide">
+            <h1>Papéis Fundamentais no Comercial</h1>
+            <div class="single-point">
+                <strong>3º Passo:</strong> Conduzir conversas 1:1 + criar APP*
+            </div>
+        </div>
+
+        <!-- Slide 20 - Passo 3 + APP Explicação -->
+        <div class="slide">
+            <h1>Papéis Fundamentais no Comercial</h1>
+            <div class="single-point" style="margin-bottom: 40px; animation: slideInUp 1s ease;">
+                <strong>3º Passo:</strong> Conduzir conversas 1:1 + criar APP*
+            </div>
+            <div class="highlight-box" style="animation: fadeInUp 1.5s ease 0.5s both;">
+                <p class="decision-focus">*APP = Acordo de Próximo Passo</p>
+                <div class="app-explanation">
+                    <p>Ponto de atenção para <strong>GARANTIR</strong> possíveis conversões.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 21 - Passo 4 -->
+        <div class="slide">
+            <h1>Papéis Fundamentais no Comercial</h1>
+            <div class="single-point">
+                <strong>4º Passo:</strong> Verificar se tem alguma dúvida/objeção sobre a mentoria + negociar + direcionar para fechamento
+            </div>
+        </div>
+
+        <!-- Slide 22 - Passo 5 -->
+        <div class="slide">
+            <h1>Papéis Fundamentais no Comercial</h1>
+            <div class="single-point">
+                <strong>5º Passo:</strong> Estar sempre atento para direcionar ao fechamento (auditório, caixa)
+            </div>
+        </div>
+
+        <!-- Slide 23 - Passo 6 -->
+        <div class="slide">
+            <h1>Papéis Fundamentais no Comercial</h1>
+            <div class="single-point">
+                <strong>6º Passo:</strong> Verificar com financeiro: contrato assinado + pagamento + conferência de dados
+            </div>
+        </div>
+
+        <!-- Slide 24 - Regra de Ouro -->
+        <div class="slide">
+            <h1>Regra de Ouro</h1>
+            <div class="highlight-box">
+                <h2 class="decision-focus">1) RELACIONE → 2) MAPEIE → 3) ADAPTE → 4) ACORDE → 5) FECHE</h2>
+            </div>
+        </div>
+
+        <!-- Slide 25 - Regra de Ouro Alerta -->
+        <div class="slide">
+            <h1>Regra de Ouro</h1>
+            <div class="highlight-box">
+                <p class="urgency">Pular 1) ou 2) prejudica as possibilidades de conversão.</p>
+                <p class="urgency">Sem Acordo de Próximo Passo, a chance evapora.</p>
+            </div>
+        </div>
+
+        <!-- Slide 26 - Perguntas D 1 -->
+        <div class="slide">
+            <h1>Perguntas-Chave: 🟥 Dominante</h1>
             <div class="single-point">
                 "Conquista mais importante nos últimos meses?"
             </div>
         </div>
 
-        <!-- Slide 30 - Perguntas D 2 -->
+        <!-- Slide 27 - Perguntas D 2 -->
         <div class="slide">
-            <h1>Perguntas-Chave: Dominante</h1>
+            <h1>Perguntas-Chave: 🟥 Dominante</h1>
             <div class="single-point">
                 "Próximo grande objetivo?"
             </div>
         </div>
 
-        <!-- Slide 31 - Perguntas D 3 -->
+        <!-- Slide 28 - Perguntas D 3 -->
         <div class="slide">
-            <h1>Perguntas-Chave: Dominante</h1>
+            <h1>Perguntas-Chave: 🟥 Dominante</h1>
             <div class="single-point">
                 "Onde está perdendo tempo/dinheiro hoje?"
             </div>
         </div>
 
-        <!-- Slide 32 - Perguntas I 1 -->
+        <!-- Slide 29 - Perguntas I 1 -->
         <div class="slide">
-            <h1>Perguntas-Chave: Influente</h1>
+            <h1>Perguntas-Chave: 🟨 Influente</h1>
             <div class="single-point">
                 "O que mais te deixa animado no negócio?"
             </div>
         </div>
 
-        <!-- Slide 33 - Perguntas I 2 -->
+        <!-- Slide 30 - Perguntas I 2 -->
         <div class="slide">
-            <h1>Perguntas-Chave: Influente</h1>
+            <h1>Perguntas-Chave: 🟨 Influente</h1>
             <div class="single-point">
                 "Momento mais marcante até agora?"
             </div>
         </div>
 
-        <!-- Slide 34 - Perguntas I 3 -->
+        <!-- Slide 31 - Perguntas I 3 -->
         <div class="slide">
-            <h1>Perguntas-Chave: Influente</h1>
+            <h1>Perguntas-Chave: 🟨 Influente</h1>
             <div class="single-point">
                 "O que você ama fazer todos os dias e por quê?"
             </div>
         </div>
 
-        <!-- Slide 35 - Dia 1 Objetivo -->
+        <!-- Slide 32 - Dia 1 Objetivo -->
         <div class="slide">
             <h1>Dia 1: Roteiro de Campo</h1>
             <div class="highlight-box">
@@ -648,7 +708,7 @@
             </div>
         </div>
 
-        <!-- Slide 36 - Dia 1 Verificação 1 -->
+        <!-- Slide 33 - Dia 1 Verificação 1 -->
         <div class="slide">
             <h1>Dia 1: Verificação</h1>
             <div class="single-point">
@@ -656,7 +716,7 @@
             </div>
         </div>
 
-        <!-- Slide 37 - Dia 1 Verificação 2 -->
+        <!-- Slide 34 - Dia 1 Verificação 2 -->
         <div class="slide">
             <h1>Dia 1: Verificação</h1>
             <div class="single-point">
@@ -664,7 +724,7 @@
             </div>
         </div>
 
-        <!-- Slide 38 - Dia 1 Verificação 3 -->
+        <!-- Slide 35 - Dia 1 Verificação 3 -->
         <div class="slide">
             <h1>Dia 1: Verificação</h1>
             <div class="single-point">
@@ -672,7 +732,7 @@
             </div>
         </div>
 
-        <!-- Slide 39 - Dia 1 Alerta -->
+        <!-- Slide 36 - Dia 1 Alerta -->
         <div class="slide">
             <h1>Dia 1: Lembrete</h1>
             <div class="highlight-box">
@@ -680,7 +740,7 @@
             </div>
         </div>
 
-        <!-- Slide 40 - TIMING CRUCIAL -->
+        <!-- Slide 37 - TIMING CRUCIAL -->
         <div class="slide">
             <h1 class="urgency">TIMING CRUCIAL</h1>
             <div class="highlight-box">
@@ -689,7 +749,7 @@
             </div>
         </div>
 
-        <!-- Slide 41 - Identificação Interesse -->
+        <!-- Slide 38 - Identificação Interesse -->
         <div class="slide">
             <h1>Identificação de Interesse</h1>
             <div class="single-point">
@@ -697,7 +757,7 @@
             </div>
         </div>
 
-        <!-- Slide 42 - Resposta Dúvida Conteúdo -->
+        <!-- Slide 39 - Resposta Dúvida Conteúdo -->
         <div class="slide">
             <h1>Se a dúvida for do CONTEÚDO</h1>
             <div class="single-point">
@@ -705,7 +765,7 @@
             </div>
         </div>
 
-        <!-- Slide 43 - Resposta Empática -->
+        <!-- Slide 40 - Resposta Empática -->
         <div class="slide">
             <h1>Resposta Empática</h1>
             <div class="single-point">
@@ -713,7 +773,7 @@
             </div>
         </div>
 
-        <!-- Slide 44 - Linguagem Corporal -->
+        <!-- Slide 41 - Linguagem Corporal -->
         <div class="slide">
             <h1>Leitura de Linguagem Corporal</h1>
             <div class="highlight-box">
@@ -722,7 +782,7 @@
             </div>
         </div>
 
-        <!-- Slide 45 - Ação Linguagem Corporal -->
+        <!-- Slide 42 - Ação Linguagem Corporal -->
         <div class="slide">
             <h1>Pessoa Não Receptiva</h1>
             <div class="single-point">
@@ -730,7 +790,7 @@
             </div>
         </div>
 
-        <!-- Slide 46 - Importância Timing -->
+        <!-- Slide 43 - Importância Timing -->
         <div class="slide">
             <h1>Por que esse TIMING é crucial?</h1>
             <div class="highlight-box">
@@ -739,35 +799,35 @@
             </div>
         </div>
 
-        <!-- Slide 47 - Dia 1 Estratégia de Conversão -->
+        <!-- Slide 44 - Dia 1 Estratégia de Conversão -->
         <div class="slide">
             <h1>Dia 1: Estratégia de Conversão</h1>
             <div class="highlight-box">
-                <p class="decision-focus">Segunda parte do dia 1: CONVERSÃO</p>
+                <p class="decision-focus">Segunda parte do dia 1: CONVERSÃO por perfil</p>
             </div>
         </div>
 
-        <!-- Slide 48 - Dia 1 D/I -->
+        <!-- Slide 45 - Dia 1 D/I -->
         <div class="slide">
-            <h1>Dia 1: Dominante/Influente</h1>
+            <h1>Dia 1: 🟥 Dominante / 🟨 Influente</h1>
             <div class="highlight-box">
                 <p class="urgency">CONVERTER NO DIA</p>
-                <p>D: ROI, velocidade, bônus de ação rápida</p>
-                <p>I: pertencimento, reconhecimento, bastidores, comunidade</p>
+                <p>🟥 D: ROI, velocidade, bônus de ação rápida</p>
+                <p>🟨 I: pertencimento, reconhecimento, bastidores, comunidade</p>
             </div>
         </div>
 
-        <!-- Slide 49 - Dia 1 S/C -->
+        <!-- Slide 46 - Dia 1 S/C -->
         <div class="slide">
-            <h1>Dia 1: Estável/Conforme</h1>
+            <h1>Dia 1: 🟩 Estável / 🟦 Conforme</h1>
             <div class="highlight-box">
                 <p class="decision-focus">APP FIRME para decisão em até 24h</p>
-                <p>S: apoio, passo a passo claro, estrutura confiável, relacionamento de confiança</p>
-                <p>C: cronograma, módulos, casos com números, garantia clara</p>
+                <p>🟩 S: apoio, passo a passo claro, estrutura confiável, relacionamento de confiança</p>
+                <p>🟦 C: cronograma, módulos, casos com números, garantia clara</p>
             </div>
         </div>
 
-        <!-- Slide 50 - APP Modelo -->
+        <!-- Slide 47 - APP Modelo -->
         <div class="slide">
             <h1>APP: Acordo de Próximo Passo</h1>
             <div class="single-point">
@@ -775,7 +835,7 @@
             </div>
         </div>
 
-        <!-- Slide 51 - APP Modelo 2 -->
+        <!-- Slide 48 - APP Modelo 2 -->
         <div class="slide">
             <h1>APP: Acordo de Próximo Passo</h1>
             <div class="single-point">
@@ -783,7 +843,7 @@
             </div>
         </div>
 
-        <!-- Slide 52 - APP Modelo 3 -->
+        <!-- Slide 49 - APP Modelo 3 -->
         <div class="slide">
             <h1>APP: Acordo de Próximo Passo</h1>
             <div class="single-point">
@@ -791,7 +851,7 @@
             </div>
         </div>
 
-        <!-- Slide 53 - APP Alerta -->
+        <!-- Slide 50 - APP Alerta -->
         <div class="slide">
             <h1>APP: Lembrete</h1>
             <div class="highlight-box">
@@ -802,7 +862,7 @@
 
         <!-- SLIDES SOBRE DECISÃO NO EVENTO - PARTE CRUCIAL -->
 
-        <!-- Slide 54 - DECISÃO NO EVENTO Título -->
+        <!-- Slide 51 - DECISÃO NO EVENTO Título -->
         <div class="slide">
             <h1 class="urgency">DECISÃO NO EVENTO</h1>
             <div class="highlight-box">
@@ -811,7 +871,7 @@
             </div>
         </div>
 
-        <!-- Slide 55 - Por que no evento -->
+        <!-- Slide 52 - Por que no evento -->
         <div class="slide">
             <h1>Por que DECISÃO NO EVENTO?</h1>
             <div class="single-point">
@@ -819,7 +879,7 @@
             </div>
         </div>
 
-        <!-- Slide 56 - Emoção se perde -->
+        <!-- Slide 53 - Emoção se perde -->
         <div class="slide">
             <h1>Por que DECISÃO NO EVENTO?</h1>
             <div class="single-point">
@@ -827,7 +887,7 @@
             </div>
         </div>
 
-        <!-- Slide 57 - Ambiente -->
+        <!-- Slide 54 - Ambiente -->
         <div class="slide">
             <h1>Por que DECISÃO NO EVENTO?</h1>
             <div class="single-point">
@@ -835,7 +895,7 @@
             </div>
         </div>
 
-        <!-- Slide 58 - Influenciadores -->
+        <!-- Slide 55 - Influenciadores -->
         <div class="slide">
             <h1>Por que DECISÃO NO EVENTO?</h1>
             <div class="single-point">
@@ -843,7 +903,7 @@
             </div>
         </div>
 
-        <!-- Slide 59 - Día 2 Título -->
+        <!-- Slide 56 - Día 2 Título -->
         <div class="slide">
             <h1 class="urgency">DIA 2: ÚLTIMO MOMENTO</h1>
             <div class="highlight-box">
@@ -852,7 +912,7 @@
             </div>
         </div>
 
-        <!-- Slide 60 - Día 2 Objetivo -->
+        <!-- Slide 57 - Día 2 Objetivo -->
         <div class="slide">
             <h1>DIA 2: Objetivo</h1>
             <div class="single-point">
@@ -860,7 +920,7 @@
             </div>
         </div>
 
-        <!-- Slide 61 - Oferta Única -->
+        <!-- Slide 58 - Oferta Única -->
         <div class="slide">
             <h1>DIA 2: Oferta Única</h1>
             <div class="highlight-box">
@@ -870,47 +930,39 @@
             </div>
         </div>
 
-        <!-- Slide 62 - Perfil Comportamental na Decisão -->
+        <!-- Slide 59 - D na Decisão -->
         <div class="slide">
-            <h1>DIA 2: Por Perfil</h1>
-            <div class="single-point">
-                Trabalhar de acordo com o perfil comportamental para mostrar o que ele NÃO PODE PERDER
-            </div>
-        </div>
-
-        <!-- Slide 63 - D na Decisão -->
-        <div class="slide">
-            <h1>DIA 2: Dominante na Decisão</h1>
+            <h1>DIA 2: 🟥 Dominante na Decisão</h1>
             <div class="single-point">
                 "Você vai perder TEMPO e DINHEIRO se não decidir AGORA. Esta oportunidade não volta."
             </div>
         </div>
 
-        <!-- Slide 64 - I na Decisão -->
+        <!-- Slide 60 - I na Decisão -->
         <div class="slide">
-            <h1>DIA 2: Influente na Decisão</h1>
+            <h1>DIA 2: 🟨 Influente na Decisão</h1>
             <div class="single-point">
                 "Este grupo VIP só está sendo formado HOJE. Você vai ficar de fora dessa comunidade única?"
             </div>
         </div>
 
-        <!-- Slide 65 - S na Decisão -->
+        <!-- Slide 61 - S na Decisão -->
         <div class="slide">
-            <h1>DIA 2: Estável na Decisão</h1>
+            <h1>DIA 2: 🟩 Estável na Decisão</h1>
             <div class="single-point">
                 "Esta é sua chance de ter SEGURANÇA total. Depois do evento, você volta para a incerteza."
             </div>
         </div>
 
-        <!-- Slide 66 - C na Decisão -->
+        <!-- Slide 62 - C na Decisão -->
         <div class="slide">
-            <h1>DIA 2: Conforme na Decisão</h1>
+            <h1>DIA 2: 🟦 Conforme na Decisão</h1>
             <div class="single-point">
                 "Todos os dados estão aqui. Você tem TODAS as informações. Adiar = perder a oportunidade."
             </div>
         </div>
 
-        <!-- Slide 67 - Nova abordagem Especialista -->
+        <!-- Slide 63 - Nova abordagem Especialista -->
         <div class="slide">
             <h1>DIA 2: Nova Abordagem do Especialista</h1>
             <div class="single-point">
@@ -918,24 +970,24 @@
             </div>
         </div>
 
-        <!-- Slide 68 - Especialista Resposta -->
+        <!-- Slide 64 - Especialista Resposta -->
         <div class="slide">
-            <h1>DIA 2: Especialista Responde</h1>
+            <h1>DIA 2: Especialista no Re-pitch</h1>
             <div class="single-point">
-                Especialista responde com <strong>prova + roteiro</strong> personalizado por perfil
+                Vai ter as <strong>objeções certas</strong> para enfraquecer
             </div>
         </div>
 
-        <!-- Slide 69 - Momento Decisão -->
+        <!-- Slide 65 - Momento Decisão -->
         <div class="slide">
             <h1>DIA 2: Momento da Decisão</h1>
             <div class="highlight-box">
-                <p class="urgency">BRINDE/MOMENTO DE DECISÃO</p>
+                <p class="urgency">CELEBRAÇÃO/MOMENTO DE DECISÃO</p>
                 <p class="decision-focus">+ ÚLTIMA JANELA DE CONDIÇÕES</p>
             </div>
         </div>
 
-        <!-- Slide 70 - Sem Saída -->
+        <!-- Slide 66 - Sem Saída -->
         <div class="slide">
             <h1>REGRA FINAL</h1>
             <div class="highlight-box">
@@ -945,7 +997,7 @@
             </div>
         </div>
 
-        <!-- Slide 71 - Encerramento -->
+        <!-- Slide 67 - Encerramento -->
         <div class="slide">
             <h1>Metodologia Completa</h1>
             <div class="highlight-box">
@@ -955,7 +1007,7 @@
             </div>
         </div>
 
-        <!-- Slide 72 - Meta Final -->
+        <!-- Slide 68 - Meta Final -->
         <div class="slide">
             <h1>Meta Final</h1>
             <div class="highlight-box">
